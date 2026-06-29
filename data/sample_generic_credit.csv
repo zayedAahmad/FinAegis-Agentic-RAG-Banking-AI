@@ -1,0 +1,6 @@
+customer_id,customer_age,annual_income,monthly_debt,requested_amount,employment_length,fico,current_loans,loan_status
+C001,31,42000,620,15000,4,705,1,Fully Paid
+C002,23,24000,880,18000,0.5,590,2,Default
+C003,45,78000,1200,30000,10,750,1,Fully Paid
+C004,38,36000,1500,24000,2,615,3,Charged Off
+C005,29,54000,700,12000,5,690,1,Fully Paid

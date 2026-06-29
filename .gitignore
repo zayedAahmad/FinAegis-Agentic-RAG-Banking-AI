@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.log
+.venv/
+reports/*.md
+models/credit_model.pkl
